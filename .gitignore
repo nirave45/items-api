@@ -1,0 +1,21 @@
+# Binaries
+bin/
+*.exe
+
+# Environment
+.env
+
+# Test coverage
+coverage.out
+
+# IDE
+.idea/
+.vscode/
+
+# Docker volumes
+postgres_data/
+
+# Swagger generated files (regenerate with make swagger)
+docs/swagger.json
+docs/swagger.yaml
+docs/docs.go
