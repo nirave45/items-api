@@ -160,7 +160,7 @@ http://localhost:8080/swagger/index.html
 ## Author
 
 **Nischitha Raveendra Kumar** — Cloud & Backend Engineer  
-[LinkedIn](https://linkedin.com/in/nischitha-raveendra-kumar) · [GitHub](https://github.com/nischitha)
+[LinkedIn](https://www.linkedin.com/in/nischitha-raveendra-kumar-466420130/) · [GitHub](https://github.com/nischitha)
 
 ---
 
